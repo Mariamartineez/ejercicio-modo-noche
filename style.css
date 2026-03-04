@@ -1,0 +1,84 @@
+img {
+    width: 300px;
+    display: block;
+    margin: 40px auto;
+
+}
+
+.subtitulo {
+    text-align: center;
+    font-family: satoshi, Arial, Helvetica, sans-serif;
+    margin: 40px;
+    font-size: 30px;
+    margin-top: 40px;
+}
+
+h1 {
+    text-align: center;
+    font-family: satoshi, Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+.subtitulo2 {
+    text-align: center;
+    font-family: satoshi, Arial, Helvetica, sans-serif;
+    margin: 40px;
+    font-size: 15px;
+    margin-top: -30px;
+}
+
+body img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 20px rgba(21, 21, 21, 0.8);
+}
+
+.tituloimagenes {
+    text-align: center;
+    font-family: satoshi, Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+h2 {
+    text-align: center;
+    font-family: satoshi, Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    margin-top: 20px;
+    font-size: 25px;
+
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    /* mantiene el contenido vertical */
+}
+
+
+#modoNoche {
+    align-self: flex-end;
+    margin: 20px;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 22px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#modoNoche:hover {
+    background-color: #333;
+}
+
+.dark {
+    background-color: #121212;
+    color: white;
+
+}
+
+.dark img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 25px rgba(255, 249, 249, 0.5);
+}
